@@ -67,6 +67,9 @@
   .hero .sub{color:#cfd8d5;font-size:16px;margin-bottom:24px}
   .hero .sub b.gold{color:var(--gold);font-weight:600}
   .remaining{font-size:14px;color:#dfe7e4;letter-spacing:.02em;margin:0 0 22px;padding-left:12px;border-left:2px solid var(--gold)}
+  .price-chip-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 20px}
+  .price-chip{font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--gold);background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 14px}
+  .price-chip-note{font-size:11px;opacity:.75}
   .remaining span{color:#9fb0ab}
   .studio-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(201,164,92,.6);text-underline-offset:4px}
   #studios{scroll-margin-top:16px}
@@ -470,6 +473,10 @@
 
         <!-- 31 available (Nov 3, 2026 availability chart) out of 85 units in Tower 2 -->
         <p class="remaining">31 of 85 residences remaining <span>· as of Nov 3</span></p>
+        <div class="price-chip-row">
+          <span class="price-chip">~₱555K–570K/sqm</span>
+          <span class="price-chip-note">*Estimated, based on current listings</span>
+        </div>
 
         <div class="ctas">
           <a class="btn" href="#book">Book an appointment</a>
