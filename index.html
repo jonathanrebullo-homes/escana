@@ -12,26 +12,26 @@
 <meta property="og:image:height" content="900">
 <meta property="og:url" content="https://escana.rebullojonathan.com/">
 <link rel="canonical" href="https://escana.rebullojonathan.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23172D2A'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' text-anchor='middle' fill='%23C9A45C'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317241A'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' text-anchor='middle' fill='%23C9A961'%3EE%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   /* ===== Design tokens (matched to the sample computation sheets) ===== */
   :root{
-    --deep:#172D2A;
-    --deep-2:#21403C;
-    --gold:#C9A45C;
-    --gold-ink:#8C6A2A;
-    --cream:#F6F2EA;
+    --deep:#17241A;
+    --deep-2:#5E7256;
+    --gold:#C9A961;
+    --gold-ink:#8A6230;
+    --cream:#F5F3EC;
     --sand:#EFE6D3;
     --paper:#FFFFFF;
-    --ink:#1C2422;
-    --muted:#5E6966;
-    --line:#E3DCCD;
-    --serif:"Cormorant Garamond", Georgia, serif;
-    --sans:"Jost", "Helvetica Neue", Arial, sans-serif;
+    --ink:#3A2E22;
+    --muted:#6B6355;
+    --line:#E4DFCF;
+    --serif:'Playfair Display','Cormorant Garamond',Georgia,serif;
+    --sans:'Montserrat','Inter','Helvetica Neue',Arial,sans-serif;
     --r:12px;
     --max:1080px;
   }
@@ -61,16 +61,16 @@
   .logo{font-family:var(--serif);font-size:24px;letter-spacing:.22em;text-decoration:none;color:#fff}
   .logo span{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.45em;color:var(--gold);margin-top:-3px}
   .nav a.mini{font-size:13px;font-weight:500;text-decoration:none;color:var(--gold);border:1px solid rgba(201,164,92,.5);padding:0 16px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px}
-  .hero .eyebrow{font-size:12px;letter-spacing:.22em;color:#b9c6c2;text-transform:uppercase;font-weight:600}
+  .hero .eyebrow{font-size:12px;letter-spacing:.22em;color:#cfc9b8;text-transform:uppercase;font-weight:600}
   .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,10.5vw,72px);line-height:1;margin:10px 0 6px}
   .hero h1 em{font-style:normal;color:var(--gold)}
-  .hero .sub{color:#cfd8d5;font-size:16px;margin-bottom:24px}
+  .hero .sub{color:#cfc9b8;font-size:16px;margin-bottom:24px}
   .hero .sub b.gold{color:var(--gold);font-weight:600}
-  .remaining{font-size:14px;color:#dfe7e4;letter-spacing:.02em;margin:0 0 22px;padding-left:12px;border-left:2px solid var(--gold)}
+  .remaining{font-size:14px;color:#e8e4d8;letter-spacing:.02em;margin:0 0 22px;padding-left:12px;border-left:2px solid var(--gold)}
   .price-chip-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 20px}
   .price-chip{font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--gold);background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 14px}
   .price-chip-note{font-size:11px;opacity:.75}
-  .remaining span{color:#9fb0ab}
+  .remaining span{color:#a9a08a}
   .studio-link{color:inherit;text-decoration:underline;text-decoration-color:rgba(201,164,92,.6);text-underline-offset:4px}
   #studios{scroll-margin-top:16px}
   #studios:target .front{box-shadow:0 0 0 3px var(--gold)}
@@ -83,7 +83,7 @@
   #book{scroll-margin-top:20px}
   /* Mobile: show the building photo behind the hero text instead of a long dark block */
   @media(max-width:859px){
-    .hero{background:linear-gradient(180deg,rgba(23,45,42,.62) 0%,rgba(23,45,42,.80) 38%,#172D2A 62%),url("hero-front-view.jpg") center top/cover no-repeat,#172D2A}
+    .hero{background:linear-gradient(180deg,rgba(23,45,42,.62) 0%,rgba(23,45,42,.80) 38%,#17241A 62%),url("hero-front-view.jpg") center top/cover no-repeat,#17241A}
     .hero-img{display:none}
     .hero{padding-bottom:40px}
   }
@@ -120,9 +120,9 @@
   .unit.request{display:flex;flex-direction:column;justify-content:space-between;background:var(--deep);color:#fff;border-color:var(--deep)}
   .unit.request h3{color:#fff}
   .unit.request .unit-head{border-color:rgba(255,255,255,.15)}
-  .unit.request .size,.unit.request .meta{color:#b9c6c2}
+  .unit.request .size,.unit.request .meta{color:#cfc9b8}
   .help-steps{list-style:none;display:grid;gap:10px;margin-top:16px}
-  .help-steps li{display:flex;gap:12px;align-items:center;font-size:14.5px;color:#e3ebe8}
+  .help-steps li{display:flex;gap:12px;align-items:center;font-size:14.5px;color:#e8e4d8}
   .help-steps b{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgba(201,164,92,.18);color:var(--gold);font-size:13px}
 
   /* ===== Payment options ===== */
@@ -285,9 +285,9 @@
   /* ===== Form ===== */
   .inquire{background:var(--deep);color:#fff}
   .inquire h2{color:#fff}
-  .inquire .muted{color:#b9c6c2}
+  .inquire .muted{color:#cfc9b8}
   .inquire .kicker{color:var(--gold)}
-  .perks{list-style:none;margin:14px 0 0;display:grid;gap:6px;font-size:14.5px;color:#dfe7e4}
+  .perks{list-style:none;margin:14px 0 0;display:grid;gap:6px;font-size:14.5px;color:#e8e4d8}
   .perks li::before{content:"✓";color:var(--gold);font-weight:600;margin-right:8px}
   form{margin-top:24px;background:var(--paper);color:var(--ink);padding:22px;border-radius:var(--r);display:grid;gap:14px}
   @media(min-width:760px){form{grid-template-columns:1fr 1fr;padding:30px}.full{grid-column:1/-1}}
@@ -344,9 +344,9 @@
   @media(min-width:760px){.seller-photo{width:120px;height:120px}}
 
   /* ===== Footer ===== */
-  footer{background:#0F1E1C;color:#9fb0ab;font-size:12.5px;padding:32px 0 28px;line-height:1.7}
+  footer{background:#121B14;color:#a9a08a;font-size:12.5px;padding:32px 0 28px;line-height:1.7}
   footer p+p{margin-top:9px}
-  footer strong{color:#e3ebe8}
+  footer strong{color:#e8e4d8}
 
   /* ===== Sticky mobile action bar ===== */
   .actionbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 1fr 1.4fr;background:var(--paper);border-top:1px solid var(--line);box-shadow:0 -6px 18px rgba(0,0,0,.08)}
@@ -431,28 +431,28 @@
   }
 
   /* ===== Ready-to-reserve box ===== */
-  .reserve-box{border:3px dashed var(--gold,#C9A45C);border-radius:12px;padding:14px;background:#FFFBF2}
+  .reserve-box{border:3px dashed var(--gold,#C9A961);border-radius:12px;padding:14px;background:#FFFBF2}
   .reserve-box.on{border-style:solid;background:#FFF6DD;animation:reservePop .5s ease}
   @keyframes reservePop{0%{transform:scale(.98)}60%{transform:scale(1.01)}100%{transform:scale(1)}}
   .reserve-toggle{display:flex;gap:12px;align-items:flex-start;cursor:pointer;margin:0;min-height:44px}
-  .reserve-toggle input{width:24px;height:24px;margin-top:2px;flex:none;accent-color:#172D2A}
-  .reserve-toggle b{display:block;font-size:clamp(17px,4.6vw,21px);font-weight:800;letter-spacing:.01em;color:#172D2A;line-height:1.25}
+  .reserve-toggle input{width:24px;height:24px;margin-top:2px;flex:none;accent-color:#17241A}
+  .reserve-toggle b{display:block;font-size:clamp(17px,4.6vw,21px);font-weight:800;letter-spacing:.01em;color:#17241A;line-height:1.25}
   .reserve-toggle small{display:block;font-size:14px;font-weight:500;color:#3f4a48;margin-top:4px}
   .reserve-box .rt-on{display:none}
   .reserve-box.on .rt-on{display:block}
   .reserve-box.on .rt-off{display:none}
-  .reserve-box.on .reserve-toggle b{color:#8C6A2A}
+  .reserve-box.on .reserve-toggle b{color:#8A6230}
   .reserve-fields{display:grid;gap:14px;margin-top:14px}
   .reserve-fields[hidden]{display:none}
   @media(min-width:760px){.reserve-fields{grid-template-columns:1fr 1fr}}
   .reserve-note{color:#4d5856!important;font-size:12.5px}
   @media (prefers-reduced-motion: reduce){.reserve-box.on{animation:none}}
-  #form-status.celebrate{display:block;background:linear-gradient(135deg,#172D2A,#21403C);color:#fff;text-align:center;padding:22px 18px;border-radius:8px}
-  #form-status.celebrate .congrats{font-size:clamp(22px,6vw,30px);font-weight:800;color:#C9A45C;line-height:1.2;margin-bottom:6px}
+  #form-status.celebrate{display:block;background:linear-gradient(135deg,#17241A,#5E7256);color:#fff;text-align:center;padding:22px 18px;border-radius:8px}
+  #form-status.celebrate .congrats{font-size:clamp(22px,6vw,30px);font-weight:800;color:#C9A961;line-height:1.2;margin-bottom:6px}
   #form-status.celebrate .welcome{font-size:18px;font-weight:700;margin-bottom:10px}
-  #form-status.celebrate p{color:#e3ebe8}
-  #form-status.celebrate .small{color:#cfd8d5}
-  #form-status.celebrate .btn{background:#C9A45C;color:#172D2A;font-weight:700}
+  #form-status.celebrate p{color:#e8e4d8}
+  #form-status.celebrate .small{color:#cfc9b8}
+  #form-status.celebrate .btn{background:#C9A961;color:#17241A;font-weight:700}
 </style>
 </head>
 <body>
@@ -502,7 +502,7 @@
     <div class="glance-grid single">
       <div class="path ps">
         <span class="path-tag">🏗️ Pre-selling · Tower 2</span>
-        <h3>Your home in Boracay</h3>
+        <h3>Five unit types, one price list</h3>
         <p class="lead">Station Zero · 31 of 85 units left</p>
         <table>
           <tr><th>Unit type</th><th style="text-align:right">From</th></tr>
@@ -611,7 +611,7 @@
             <button type="button" class="flip-btn" data-flip-toggle aria-expanded="false">↻ See floor plan</button>
           </div>
           <div class="face unit back" aria-hidden="true">
-            <div class="back-head"><h3>Studio Deluxe</h3><span>Floor plan · 37.86 – 38.70 sqm</span></div>
+            <div class="back-head"><h3>Studio Deluxe</h3><span>Floor plan · 37.86 sqm</span></div>
             <img src="layout-studio-deluxe.jpg" alt="Studio Deluxe unit floor plan" loading="lazy" width="2000" height="1400">
             <div class="back-actions"><a href="layout-studio-deluxe.jpg" target="_blank" rel="noopener">View full size</a><button type="button" class="flip-btn" data-flip-toggle>↻ Back to prices</button></div>
           </div>
@@ -1116,7 +1116,7 @@
 <!-- ===================== FOOTER ===================== -->
 <footer>
   <div class="wrap">
-    <p><strong>Disclaimer.</strong> This page is maintained by Jonathan Rebullo, Country Manager under Vista Land. It is not the official website of Brittany Corporation or Vista Land &amp; Lifescapes, Inc.</p>
+    <p><strong>Disclaimer.</strong> This page is maintained by Jonathan Rebullo, Country Manager under Vista Land. It is not the official website of Brittany Corporation or Vista Land &amp; Lifescapes, Inc. Please ask for the project's official DHSUD License to Sell and registration details before reserving.</p>
     <p>Prices, reservation fees, payment terms and availability are subject to change without prior notice. Figures shown are sample computations, not official quotations. All images are artist's perspectives for illustration only.</p>
     <p>© <span id="year"></span> Jonathan Rebullo</p>
   </div>
