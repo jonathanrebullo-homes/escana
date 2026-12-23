@@ -199,7 +199,7 @@
   .aerial-slideshow{position:relative;border-radius:var(--r);overflow:hidden;background:#17241A}
   .aerial-slide{display:none}
   .aerial-slide.is-active{display:block}
-  .aerial-slide img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+  .aerial-slide img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;display:block}
   .aerial-nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:none;background:rgba(23,36,26,.55);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
   .aerial-nav:hover{background:rgba(23,36,26,.8)}
   .aerial-nav.prev{left:14px}
@@ -510,6 +510,9 @@
       </div>
       <div class="aerial-slide">
         <img src="site-development-plan.jpg" alt="Site development plan of Escana at Station Zero Beach, showing Towers 1 to 4 next to Shangri-La and Mövenpick Boracay" loading="lazy" width="1600" height="900">
+      </div>
+      <div class="aerial-slide">
+        <img src="boracay-stations-map.jpg" alt="Map of Boracay island showing Station Zero, Station 1, Station 2, Station 3, Bulabog, Yapak and Manoc-Manoc" loading="lazy" width="1600" height="1067">
       </div>
       <button type="button" class="aerial-nav prev" aria-label="Previous photo">‹</button>
       <button type="button" class="aerial-nav next" aria-label="Next photo">›</button>
@@ -1165,7 +1168,8 @@
   if (!root) return;
   const captions = [
     "Escana Boracay · aerial shot, with Shangri-La, Mövenpick and Crimson marked for reference (artist's rendering)",
-    "Site development plan · Towers 1–4 at Station Zero Beach, next to Shangri-La and Mövenpick Boracay"
+    "Site development plan · Towers 1–4 at Station Zero Beach, next to Shangri-La and Mövenpick Boracay",
+    "Escana sits at Station Zero — north of Station 1, the quieter, more exclusive end of Boracay"
   ];
   const slides = Array.from(root.querySelectorAll(".aerial-slide"));
   const dotsWrap = root.querySelector(".aerial-dots");
