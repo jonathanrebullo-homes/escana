@@ -196,6 +196,18 @@
   .designer{margin-top:14px;padding:14px;background:var(--cream);border:1px solid var(--line);border-radius:var(--r);font-size:14.5px}
   .boracay{background:var(--paper)}
   .band{margin-bottom:22px}
+  .aerial-slideshow{position:relative;border-radius:var(--r);overflow:hidden;background:#17241A}
+  .aerial-slide{display:none}
+  .aerial-slide.is-active{display:block}
+  .aerial-slide img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+  .aerial-nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:none;background:rgba(23,36,26,.55);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+  .aerial-nav:hover{background:rgba(23,36,26,.8)}
+  .aerial-nav.prev{left:14px}
+  .aerial-nav.next{right:14px}
+  .aerial-caption{position:absolute;left:0;right:0;bottom:30px;margin:0;padding:8px 54px;color:#fff;font-size:12.5px;text-align:center}
+  .aerial-dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:7px}
+  .aerial-dots button{width:7px;height:7px;border-radius:50%;border:none;background:rgba(255,255,255,.45);padding:0;cursor:pointer}
+  .aerial-dots button.is-active{background:#fff}
   .band img{border-radius:var(--r);aspect-ratio:10/3;object-fit:cover}
   .bfacts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
   @media(min-width:860px){.bfacts{grid-template-columns:repeat(4,1fr)}}
@@ -492,10 +504,18 @@
 <!-- ===================== AERIAL VIEW ===================== -->
 <section id="aerial" style="padding:36px 0 8px">
   <div class="wrap">
-    <figure class="band" style="margin-bottom:10px">
-      <img src="aerial-view.jpg" alt="Aerial shot of Boracay island showing Escana's location next to Shangri-La, Mövenpick and Crimson" loading="lazy" width="1486" height="838" style="aspect-ratio:16/9;object-fit:cover">
-      <figcaption>Escana Boracay · aerial shot, with Shangri-La, Mövenpick and Crimson marked for reference (artist's rendering)</figcaption>
-    </figure>
+    <div class="aerial-slideshow" id="aerial-slideshow">
+      <div class="aerial-slide is-active">
+        <img src="aerial-view.jpg" alt="Aerial shot of Boracay island showing Escana's location next to Shangri-La, Mövenpick and Crimson" loading="lazy" width="1600" height="900">
+      </div>
+      <div class="aerial-slide">
+        <img src="site-development-plan.jpg" alt="Site development plan of Escana at Station Zero Beach, showing Towers 1 to 4 next to Shangri-La and Mövenpick Boracay" loading="lazy" width="1600" height="900">
+      </div>
+      <button type="button" class="aerial-nav prev" aria-label="Previous photo">‹</button>
+      <button type="button" class="aerial-nav next" aria-label="Next photo">›</button>
+      <p class="aerial-caption"></p>
+      <div class="aerial-dots" role="tablist" aria-label="Aerial view photos"></div>
+    </div>
   </div>
 </section>
 
@@ -1137,6 +1157,46 @@
   <a class="book" href="#book">📅 Book</a>
   <a class="primary" href="#inquire"><span class="pulse-label">Inquire</span></a>
 </nav>
+
+<script>
+/* Aerial view slideshow: cycles through the slides, with prev/next buttons, dots, and captions. */
+(function () {
+  const root = document.getElementById("aerial-slideshow");
+  if (!root) return;
+  const captions = [
+    "Escana Boracay · aerial shot, with Shangri-La, Mövenpick and Crimson marked for reference (artist's rendering)",
+    "Site development plan · Towers 1–4 at Station Zero Beach, next to Shangri-La and Mövenpick Boracay"
+  ];
+  const slides = Array.from(root.querySelectorAll(".aerial-slide"));
+  const dotsWrap = root.querySelector(".aerial-dots");
+  const captionEl = root.querySelector(".aerial-caption");
+  let i = 0, timer;
+
+  slides.forEach((_, n) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.setAttribute("aria-label", "Go to photo " + (n + 1));
+    b.addEventListener("click", () => go(n));
+    dotsWrap.appendChild(b);
+  });
+  const dots = Array.from(dotsWrap.children);
+
+  function go(n) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, idx) => s.classList.toggle("is-active", idx === i));
+    dots.forEach((d, idx) => d.classList.toggle("is-active", idx === i));
+    captionEl.textContent = captions[i] || "";
+    resetTimer();
+  }
+  function resetTimer() {
+    clearInterval(timer);
+    timer = setInterval(() => go(i + 1), 6000);
+  }
+  root.querySelector(".aerial-nav.prev").addEventListener("click", () => go(i - 1));
+  root.querySelector(".aerial-nav.next").addEventListener("click", () => go(i + 1));
+  go(0);
+})();
+</script>
 
 <script>
 /* =====================================================================
